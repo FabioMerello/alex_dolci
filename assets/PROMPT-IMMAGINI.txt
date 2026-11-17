@@ -1,0 +1,14 @@
+Se vuoi sostituire le illustrazioni con immagini fotorealistiche create da un generatore di immagini (Midjourney, DALL-E, ecc.),
+usa questi prompt, salva i file in assets/img/ e aggiorna il campo "img" del prodotto in script.js (es. "assets/img/prodotto-01.jpg").
+Formato consigliato: quadrato 1200x1200 px, JPG sotto i 300 KB.
+
+Base comune: "professional food photography, soft natural window light, pastel pink background, shallow depth of field, clean minimal styling, 1:1"
+01 Torta personalizzata: "pink buttercream layer cake with piped decorations and fresh berries"
+02 Torta a due piani: "elegant two-tier white and lilac wedding-style cake with sugar flowers"
+03 Torta di compleanno: "birthday cake with lit candles, pastel frosting and sprinkles"
+04 Biscotti decorati: "decorated sugar cookies with royal icing in pastel colours, gift box"
+05 Biscotti a tema: "heart and star shaped iced cookies, Valentine and celebration theme"
+06 Cupcake: "four frosted cupcakes with swirled buttercream and cherries"
+07 Tartellette: "mini fruit tartlets with pastry cream and fresh berries"
+08 Vassoio: "assorted mini pastries and cookies on a silver tray, party buffet"
+Hero: "celebration table with a two-tier cake, cupcakes and decorated cookies, pastel pink background, 4:5"

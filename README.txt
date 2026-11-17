@@ -1,0 +1,1 @@
+Pubblicazione su GitHub Pages: carica il contenuto della cartella in un repository, poi Settings > Pages > Deploy from branch (main, /root). Prodotti, prezzi (ESEMPI da sostituire) e immagini si modificano all'inizio di script.js. Dati del titolare da completare nelle pagine legali.
